@@ -1,0 +1,5 @@
+variant,total_return,annualised_return_cagr,sharpe,ann_volatility,max_drawdown,alpha_ann,beta
+"all-pairs, no hl-filter",-0.1271,-0.0594,-1.1978,0.05,-0.1391,-0.0617,0.013
+"all-pairs, hl<= 18",-0.1699,-0.0804,-1.6341,0.0505,-0.1793,-0.0846,0.014
+"same-sector, no hl-filter",-0.1318,-0.0616,-1.771,0.0355,-0.1669,-0.063,0.001
+"same-sector, hl<= 18",-0.1487,-0.0795,-1.874,0.0437,-0.1765,-0.0843,0.016
